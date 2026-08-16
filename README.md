@@ -1,3 +1,5 @@
+
+
 ## A Collection of Platform, Tools, Resources and Companies for Antibody Engineering
 
 
@@ -83,7 +85,7 @@
 | Natural Antibody|Unlocking the power of data-driven predictive methods for antibody therapeutic industry. | <a href="https://naturalantibody.com/" target="_blank">Link</a> |
 | Profluent | Decoding the language of proteins with AI | <a href="https://www.profluent.bio/" target="_blank">Link</a> |
 | BigHat Biosciences | BigHat Biosciences is designing safer, more effective antibody therapies for patients using machine learning and synthetic biology. | <a href="https://www.bighatbio.com/" target="_blank">Link</a> |
-| MiLaboratories | Building Platforma, the decision software for antibody discovery from sequence to evidence-based lead panel. End-to-end solutions for display and immunization campaigns including clonotyping, 3D structures, and developability prediction | <a href="https://platforma.bio" target ="_blank">Link</a>
+| MiLaboratories | Building Platforma, the decision software for antibody discovery from sequence to evidence-based lead panel. End-to-end solutions for display and immunization campaigns including clonotyping, 3D structures, and developability prediction | <a href="https://platforma.bio" target="_blank">Link</a>
 
 ### Other Collections
 
