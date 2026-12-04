@@ -41,6 +41,7 @@
 | Tool Type | Tool Name | Description | PMID/Link | 
 |---|---|---|---|
 | Database | Antibody Registry | The Antibody Registry gives researchers a way to universally identify antibodies used in their research. | <a href="https://antibodyregistry.org/" target="_blank">Link</a> | 
+| Database | ichorbio Biosimilar Reference Database | Sequences and key biophysical data for 478 biosimilar and reference antibodies, CC BY 4.0, archived on Zenodo (10.5281/zenodo.23350140). | <a href="https://github.com/ichorbio/biosimilar-reference-database" target="_blank">GitHub</a> |
 | Database | PDB | Database of protein structures | <a href="https://pubmed.ncbi.nlm.nih.gov/10592235/" target="_blank">10592235</a> |
 | Database | OAS | Compendium of Ig sequences gathered from large NGS studies | <a href="https://pubmed.ncbi.nlm.nih.gov/30217829/" target="_blank">30217829</a> |
 | Database | SAbDab | Antibody structures in PDB | <a href="https://pubmed.ncbi.nlm.nih.gov/24214988/" target="_blank">24214988</a> |
@@ -75,6 +76,7 @@
 | Name | Description | Link |
 |---|---|---|
 | Benchmarking of antibody modeling methods | It contains the raw, intermediate and output data involved in the comparison of three tools of protein structure modelling from plain amino acid sequence. | <a href="https://github.com/stcmz/antibody-modelling-benchmark" target="_blank">GitHub</a> |
+| ichorbio Developability Benchmark | Free web tool that places an antibody candidate against the 137 clinical-stage antibodies measured by Jain et al. (PNAS 2017) across 12 biophysical developability assays, with clinical status refreshed to 2026 so a candidate can be compared against the 59 that reached approval. No login required. | <a href="https://ichor.bio/tools/developability-benchmark" target="_blank">Link</a> |
 
 ### Companies
 
